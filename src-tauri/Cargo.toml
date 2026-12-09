@@ -1,0 +1,14 @@
+[package]
+name = "argus-os"
+version = "0.1.0"
+description = "ARGUS OS desktop shell"
+authors = ["JEEN INDUSTRIES"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2.8.0" }
+
+[dependencies]
+rusqlite = { version = "0.43.0", features = ["bundled"] }
+serde = { version = "1.0.230", features = ["derive"] }
+tauri = { version = "2.13.0" }
